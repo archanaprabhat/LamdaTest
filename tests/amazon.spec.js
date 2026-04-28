@@ -7,7 +7,7 @@ async function getProductPrice(page, productName) {
   await page.keyboard.press("Enter");
 
   const results = page.locator(
-    'div.s-main-slot div[data-component-type="s-search-result"]',
+    'div.s-main-slot div[data-component-type="s-search-result"]'
   );
   await expect(results.first()).toBeVisible();
 
@@ -20,7 +20,7 @@ async function getProductPrice(page, productName) {
   console.log(`${productName} Price: ${price}`);
 
   const addToCartButton = firstProduct.locator(
-    'button[name="submit.addToCart"]',
+    'button[name="submit.addToCart"]'
   );
   await expect(addToCartButton).toBeVisible();
 
